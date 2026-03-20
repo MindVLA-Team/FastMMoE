@@ -1,7 +1,6 @@
 # [CVPR 2026 Findings] FastMMoE: Accelerating Multimodal Large Language Models through Dynamic Expert Activation and Routing-Aware Token Pruning
 
 
-
 [[Paper](https://arxiv.org/abs/2511.17885)] [[**🇨🇳 中文版**](./README_zh.md)]
 
 **FastMMoE** is a training-free acceleration framework tailored for Mixture-of-Experts (MoE) based Multimodal Large Language Models (MLLMs). By leveraging **Dynamic Expert Activation** and **Routing-Aware Token Pruning**, FastMMoE significantly reduces inference latency and computational costs (FLOPs) while maintaining model performance.

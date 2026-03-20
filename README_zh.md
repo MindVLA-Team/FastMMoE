@@ -1,7 +1,6 @@
 # [CVPR 2026 Findings] FastMMoE: 基于动态专家激活与路由感知Token剪枝的多模态大模型加速框架
 
 
-
 [[论文]](https://arxiv.org/abs/2511.17885) [[**🇺🇸 English**](./README.md)]
 
 **FastMMoE** 是一个专为基于混合专家（MoE）架构的多模态大语言模型（MLLMs）设计的**训练无关（Training-free）**加速框架。通过**动态专家激活（Dynamic Expert Activation）**和**路由感知Token剪枝（Routing-Aware Token Pruning）**两大核心策略，FastMMoE 在保持模型性能的同时，显著降低了推理延迟和计算开销（FLOPs）。
